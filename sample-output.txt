@@ -1,0 +1,69 @@
+
+=== 1. Create product objects ===
+3 products created.
+
+=== 2. Display all products ===
+ID: 101 | Rice 5KG   | Grocery     | Price: 2,500.00 | Discount: 125.00 | Final: 2,375.00 | Stock: 100
+ID: 102 | HP Laptop  | Electronics | Price: 250,000.00 | Discount: 25,000.00 | Final: 225,000.00 | Stock: 10
+ID: 103 | T-Shirt    | Clothing    | Price: 3,000.00 | Discount: 450.00 | Final: 2,550.00 | Stock: 50
+
+=== 3. Create a shopping cart ===
+The shopping cart is empty.
+
+=== 4-6. Add products to the cart ===
+Added 2 x Rice 5KG.
+Added 1 x HP Laptop.
+Added 3 x T-Shirt.
+
+=== 7. Add the same product again (quantity goes from 2 to 5) ===
+Added 3 x Rice 5KG.
+
+=== 8. Display the shopping cart ===
+-------------------------------------------------------------------------------------------
+ID    Name         Category       Unit Price     Discount  Final Price   Qty       Subtotal
+-------------------------------------------------------------------------------------------
+101   Rice 5KG     Grocery          2,500.00       125.00     2,375.00     5      11,875.00
+102   HP Laptop    Electronics    250,000.00    25,000.00   225,000.00     1     225,000.00
+103   T-Shirt      Clothing         3,000.00       450.00     2,550.00     3       7,650.00
+-------------------------------------------------------------------------------------------
+Total items: 9 | Total cart amount: 244,525.00
+
+=== 9. Calculate the total ===
+Cart total: 244,525.00
+
+=== 10. Update a quantity (T-Shirt from 3 to 5) ===
+Quantity of product 103 updated to 5.
+
+=== 11. Remove a product ===
+HP Laptop was removed from the cart.
+
+=== 12. Display the updated cart ===
+-------------------------------------------------------------------------------------------
+ID    Name         Category       Unit Price     Discount  Final Price   Qty       Subtotal
+-------------------------------------------------------------------------------------------
+101   Rice 5KG     Grocery          2,500.00       125.00     2,375.00     5      11,875.00
+103   T-Shirt      Clothing         3,000.00       450.00     2,550.00     5      12,750.00
+-------------------------------------------------------------------------------------------
+Total items: 10 | Total cart amount: 24,625.00
+
+=== 13. Refund a clothing product ===
+SUCCESS: Refund of 2,550.00 per unit processed for T-Shirt.
+
+=== 14. Try to refund grocery and electronics products ===
+FAILED: Rice 5KG cannot be refunded (Grocery products are not refundable).
+FAILED: HP Laptop cannot be refunded (Electronics products are not refundable).
+
+=== Extra: invalid operations are reported, not ignored ===
+ERROR: Not enough stock for HP Laptop: requested 11, available 10.
+ERROR: Not enough stock for Rice 5KG: 5 already in cart, only 95 more can be added, but requested 96.
+ERROR: Quantity must be greater than zero, but was -1.
+ERROR: Product must not be null.
+ERROR: Quantity cannot be zero. Use removeItem() to remove a product.
+Product ID 999 is not in the cart. Nothing was removed.
+ERROR: Price must be zero or more, but was -300.0.
+
+=== 15. Clear the shopping cart ===
+The shopping cart is empty.
+Cart total: 0.00
+ERROR: The shopping cart is empty. There is nothing to update.
+The shopping cart is empty. Nothing was removed.
